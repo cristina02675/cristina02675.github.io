@@ -16,7 +16,7 @@ My professional experience has primarily focused on community engagement and org
 ## Projects 
 1. E-Portfolio : Github portfolio
 2. [Portfolio Development Process](portfolio-development/)
-
+3. [OM 620 Assignments](om620.md): Inventory data cleaning and safety stock analysis
 
 ## Skills 
 
