@@ -6,7 +6,7 @@ layout: default
 
 ## Summary 
 
-Welcome to my e-portfolio. This website was created as part of OM 621 and showcases coursework, projects, and skills developed as the course progresses. The portfolio highlights my experience using GitHub Pages, Markdown, data analysis concepts, and other course-related projects as I continue to expand my professional and technical skills.
+This website was created to showcases coursework, projects, and skills developed. The portfolio highlights my experience using GitHub Pages, Markdown, data analysis concepts, and other course-related projects as I continue to expand my professional and technical skills.
 
 My professional experience has primarily focused on community engagement and organizational support, while my coursework has provided opportunities to develop technical, analytical, and problem-solving skills that can be applied across a variety of industries.
 
@@ -21,12 +21,19 @@ My professional experience has primarily focused on community engagement and org
 
 ## Skills 
 
-- Problem Solving
-- Organization and Time Management
 - Strong Communication
 - Team Collaboration
 - Public Relations
 - Research and Analysis
 - Microsoft Excel
+- Microsoft Power BI
 - GitHub Pages
 - Data Visualization Fundamentals
+- Version Control
+- GitHub Pages
+- Markdown
+- Technical Documentation
+- Python (Program Language) 
+- SQL
+- Pandas
+- Demand Forecasting 
